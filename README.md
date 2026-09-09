@@ -3,6 +3,8 @@
 A web-based Student Management System built with Django that helps manage students, departments, designations, and related operations efficiently. This project is designed for learning purposes and demonstrates CRUD operations, AJAX integration, and structured application design using Django.
 
 ---
+Live Website:
+https://erp1.teamsolutionsbangladesh.com/
 
 ## 🚀 Features
 
